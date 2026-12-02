@@ -1,0 +1,17 @@
+{
+  "model": "distilbert/distilbert-base-uncased",
+  "seed": 42,
+  "max_length": 128,
+  "batch_size": 16,
+  "epochs": 3,
+  "learning_rates": {
+    "frozen_encoder": 0.001,
+    "full_fine_tuning": 2e-05
+  },
+  "train_limit": 12000,
+  "train_size": 10800,
+  "validation_size": 1200,
+  "test_size": 7600,
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu"
+}
